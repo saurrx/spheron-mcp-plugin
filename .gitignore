@@ -31,7 +31,3 @@ Thumbs.db
 test-*.js
 test-*.log
 test-*.yaml
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-.gitignore
